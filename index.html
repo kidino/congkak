@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Congkak - Traditional Malaysian Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Congkak</h1>
+            <div class="game-info">
+                <div class="current-player">Current Player: <span id="current-player">Player 1</span></div>
+                <button id="reset-btn" class="btn">New Game</button>
+            </div>
+        </header>
+
+        <div class="board-container">
+            <!-- Marbles in Hand Indicator -->
+            <div id="marbles-in-hand" class="marbles-in-hand hidden">
+                <div class="hand-count">0</div>
+                <div class="hand-label">In Hand</div>
+            </div>
+            
+            <!-- Player 2 Home (Left) -->
+            <div class="home-hole player2-home" id="home-p2">
+                <div class="home-label">P2 Home</div>
+                <div class="marble-count">0</div>
+            </div>
+
+            <!-- Playing Holes -->
+            <div class="playing-area">
+                <!-- Player 2 Row (Top Row: holes 0-6) -->
+                <div class="row player2-row">
+                    <div class="hole" data-index="0">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="1">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="2">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="3">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="4">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="5">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="6">
+                        <div class="marble-count">7</div>
+                    </div>
+                </div>
+
+                <!-- Player 1 Row (Bottom Row: holes 7-13) -->
+                <div class="row player1-row">
+                    <div class="hole" data-index="7">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="8">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="9">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="10">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="11">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="12">
+                        <div class="marble-count">7</div>
+                    </div>
+                    <div class="hole" data-index="13">
+                        <div class="marble-count">7</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Player 1 Home (Right) -->
+            <div class="home-hole player1-home" id="home-p1">
+                <div class="home-label">P1 Home</div>
+                <div class="marble-count">0</div>
+            </div>
+        </div>
+
+        <div class="game-status" id="game-status"></div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
